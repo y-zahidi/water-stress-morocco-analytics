@@ -18,7 +18,7 @@ In a production environment, data would flow from:
 - **Water utility meters** - Consumption by sector
 - **Groundwater wells** - Aquifer levels
 
-For this project, I built a synthetic data generator that produces statistically realistic values matching published FAO/World Bank figures.
+For this project, I built a synthetic data generator that produces plausible values. FAO and World Bank figures were used only as rough plausibility checks.
 
 ### Tier 2: Data Warehouse (MySQL)
 
@@ -55,7 +55,7 @@ For this project, I built a synthetic data generator that produces statistically
 
 ## Data Flow
 
-Monthly update cycle:
+How a monthly update would run in a real deployment (this project loads generated data):
 
 1. **Day 1-2:** Source systems finalize previous month's data
 2. **Day 3 (2 AM):** ETL job triggered
@@ -87,6 +87,8 @@ Monthly update cycle:
 
 ## Security Considerations
 
+These are design notes for a real deployment, not controls running in this project.
+
 **Database:**
 - Role-based access (read-only for BI, write for ETL)
 - SSL connections enforced
@@ -105,7 +107,7 @@ Monthly update cycle:
 ## Scalability
 
 **Current state:**
-- 68K records, sub-second queries
+- About 36,000 records
 - Single MySQL server, desktop QlikView
 
 **Production scaling (if deployed):**

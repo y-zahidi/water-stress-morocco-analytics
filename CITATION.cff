@@ -4,11 +4,10 @@ title: "Water Stress Morocco Analytics"
 authors:
   - family-names: Zahidi
     given-names: Yassir
-    email: yassirzahidi8@gmail.com
 type: dataset
 abstract: >-
-  A data warehouse and analytical model exploring water-stress indicators
-  across Moroccan regions (2015–2025). Star schema, 12 regions, ~68k rows,
+  A data warehouse and analytical model on synthetic water-stress records
+  across Moroccan regions (2015–2025). Star schema, 12 regions, ~36k rows,
   built in MySQL with QlikView dashboards.
 keywords:
   - water-stress
@@ -16,5 +15,4 @@ keywords:
   - data-warehouse
   - star-schema
   - analytics
-license: MIT
 repository-code: "https://github.com/y-zahidi/water-stress-morocco-analytics"

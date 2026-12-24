@@ -1,11 +1,6 @@
-# Water Stress Morocco Analytics
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="Water Stress Morocco. A data warehouse and dashboards, built on synthetic data. MySQL, QlikView, Python."></picture>
 
 > A data-warehouse and BI case study covering Morocco’s 12 regions, 46 cities, and 131 months of synthetic water-stress records.
-
-![Portfolio case study](https://img.shields.io/badge/status-portfolio_case_study-5cf2c1?labelColor=0a0e14)
-![Data boundary](https://img.shields.io/badge/data-synthetic_|_validated-5cf2c1?labelColor=0a0e14)
-![Warehouse](https://img.shields.io/badge/warehouse-MySQL_8.0-5cf2c1?labelColor=0a0e14)
-![BI](https://img.shields.io/badge/BI-QlikView-5cf2c1?labelColor=0a0e14)
 
 ## Case file
 
@@ -21,7 +16,7 @@ The purpose is to demonstrate data modeling, reproducible generation, BI data pr
 | Time | 131 monthly periods from January 2015 to November 2025. |
 | Domains | Agriculture, industry, domestic use, and services. |
 | Warehouse | Seven-table MySQL star schema with foreign keys and checks. |
-| Records | Approximately 68,000 generated and dependent rows. |
+| Records | Approximately 36,000 rows: 6,000 for availability, 6,000 for the stress index, 24,000 for consumption. |
 | Reporting | QlikView dashboards for national, regional, and city-level views. |
 
 ## Architecture
@@ -39,6 +34,12 @@ QlikView dashboards and KPI views
 ```
 
 The source model, warehouse, and reporting layer are kept separate so that generated records can be reproduced and dashboard logic can be inspected independently.
+
+## The dashboards
+
+| National view, 2020 | City view, 2022 |
+|:--:|:--:|
+| ![National dashboard](screenshots/dashboard_national_2020.png) | ![City dashboard](screenshots/dashboard_cities_2022.png) |
 
 ## Evidence
 
@@ -96,6 +97,10 @@ This project demonstrates star-schema design, reproducible synthetic-data genera
 - [ ] Compare forecasting approaches on the consumption fact table.
 - [ ] Add an interactive regional map with explicit data-source labeling.
 
+## Team
+
+Built with M. T. Benmahi as an academic project, as credited in the [LICENSE](LICENSE).
+
 ## License and data policy
 
 The repository is a portfolio case study. Generated records and project materials are provided for review and are not presented as official public statistics. See [LICENSE](LICENSE) for the repository terms.
@@ -107,3 +112,7 @@ I am **Yassir Zahidi**, a security engineering student focused on data systems, 
 - Portfolio: <https://y-zahidi.github.io>
 - GitHub: <https://github.com/y-zahidi>
 - LinkedIn: <https://www.linkedin.com/in/yassir-zahidi/>
+
+---
+
+<sub>**More software and data:** [HTMLCamp](https://github.com/y-zahidi/HTMLCamp) · [Rabat Cultural Website](https://github.com/y-zahidi/Rabat-Cultural-Website) · [eduflow-lms](https://github.com/y-zahidi/eduflow-lms) · [FacturationPro](https://github.com/y-zahidi/FacturationPro-Enterprise) · [Linux MOTD Dashboard](https://github.com/y-zahidi/linux-motd-dashboard-showcase) · [everything else](https://github.com/y-zahidi)</sub>
