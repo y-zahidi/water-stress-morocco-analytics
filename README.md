@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="Water Stress Morocco. A data warehouse and dashboards, built on synthetic data. MySQL, QlikView, Python."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/map/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/map/banner-dark.svg"><img src="assets/map/banner-light.svg" width="100%" alt="Water Stress Morocco. A data warehouse and dashboards, built on synthetic data. MySQL, QlikView, Python."></picture>
 
 > A data-warehouse and BI case study covering Morocco’s 12 regions, 46 cities, and 131 months of synthetic water-stress records.
 
